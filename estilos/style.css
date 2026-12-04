@@ -7,3 +7,58 @@
   --destaque-inverso
   --fundo-card
 */
+
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+:root{
+
+  --fundo-principal:#f9f0df;
+  --texto:#222222;
+  --texto-inverso:#f2f2f2;
+  --destaque:#122C4F;
+  --destaque-inverso:#5C89B3;
+  --fundo-card:#f2f2f2;
+}
+
+body{
+  font-size: 1.5em;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  background-color: var(--fundo-principal);
+  color: var(--texto);
+}
+
+header{
+  background-color: var(--destaque);
+  color: var(--texto);
+  display: flex;
+  justify-content: flex-end;
+  align-content: center;
+  padding: 12px;
+  box-shadow: 1px 20px 20px rgba(255, 255, 255, 0.859);
+}
+
+nav#menu ul{
+  list-style: none;
+  display: flex;
+  gap: 10px;  
+}
+
+nav#menu a{
+  text-decoration: none;
+  color: var(--texto-inverso);
+  font-weight: bolder;
+  padding: 12px 15px;
+  border-radius: 7px;
+}
+
+nav#menu a:hover{
+  background-color: var(--destaque-inverso);
+  color: var(--destaque);
+  transition: background-color .2s, color .4s ;
+  
+
+}
