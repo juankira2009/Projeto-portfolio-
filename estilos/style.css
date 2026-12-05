@@ -20,15 +20,16 @@
   --texto:#222222;
   --texto-inverso:#f2f2f2;
   --destaque:#122C4F;
-  --destaque-inverso:#5C89B3;
+  --destaque-inverso:#638cb6;
   --fundo-card:#f2f2f2;
 }
 
 body{
   font-size: 1.5em;
-  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
   background-color: var(--fundo-principal);
   color: var(--texto);
+  
 }
 
 header{
@@ -59,6 +60,53 @@ nav#menu a:hover{
   background-color: var(--destaque-inverso);
   color: var(--destaque);
   transition: background-color .2s, color .4s ;
-  
+}
 
+main{
+  display: grid;
+  grid-template-columns: 1fr 90vw 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+section#ficha{
+  background-color: var(--fundo-card);
+  padding: 20px;
+  border-radius: 10px;
+  grid-column: 2;
+}
+
+section#ficha img.foto{
+  width: 200px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 9px solid var(--fundo-card);
+  outline: 7px solid var(--destaque);
+  margin: auto;
+  display: block;
+  margin-bottom: 15px ;
+}
+section#ficha h1{
+  font-size: 1.8em;
+  margin: 15px 0px;
+  color: var(--destaque);
+  text-align: left;
+}
+
+div#social{
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  font-size: 1.2em;
+  margin-top: 20px;
+}
+
+div#social a{
+  color: var(--destaque);
+}
+
+div#social a:hover{
+  color:  var(--destaque-inverso);
 }
