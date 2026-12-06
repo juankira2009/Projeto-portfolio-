@@ -16,10 +16,10 @@
 
 :root{
 
-  --fundo-principal:#f9f0df;
+  --fundo-principal:#dfd6c5;
   --texto:#222222;
   --texto-inverso:#f2f2f2;
-  --destaque:#122C4F;
+  --destaque:#0c3d7d;
   --destaque-inverso:#638cb6;
   --fundo-card:#f2f2f2;
 }
@@ -40,7 +40,7 @@ header{
   justify-content: flex-end;
   align-content: center;
   padding: 12px;
-  box-shadow: 1px 20px 20px rgba(255, 255, 255, 0.859);
+  box-shadow: 1px 10px 10px rgba(255, 255, 255, 0.612);
   
 }
 
@@ -154,3 +154,47 @@ position: relative;
 .obs p{
 font-size: .6em;
 }
+article#skills{
+  
+}
+
+#skill-container{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap:30px;
+}
+ #skill-container .info{
+display: flex;
+justify-content: space-between;
+ }
+
+ #skill-container .nome{
+  font-weight: bold;
+  color: var(--texto);
+ }
+
+ #skill-container .porcent{
+  font-weight: bold;
+  color: var(--destaque);
+ }
+
+div.barra{
+  background-color: var(--fundo-principal);
+  border-radius: 10px;
+  width: 100%;
+  height: 8px;
+}
+
+  div.progresso{
+  background-color: var(--destaque-inverso);
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+ }
+
+ @media screen and (min-width:768px) {
+  div#skill-container{
+    grid-template-columns: 1fr 1fr;
+  }
+
+ }
