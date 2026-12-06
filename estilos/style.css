@@ -33,6 +33,7 @@ body{
 }
 
 header{
+  
   background-color: var(--destaque);
   color: var(--texto);
   display: flex;
@@ -40,12 +41,14 @@ header{
   align-content: center;
   padding: 12px;
   box-shadow: 1px 20px 20px rgba(255, 255, 255, 0.859);
+  
 }
 
 nav#menu ul{
   list-style: none;
   display: flex;
   gap: 10px;  
+  
 }
 
 nav#menu a{
