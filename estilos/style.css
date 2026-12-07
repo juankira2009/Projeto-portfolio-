@@ -192,9 +192,36 @@ div.barra{
     border-radius: 10px;
  }
 
+ #formacao-container{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+ }
+
+ .curso{
+  padding: 5px;
+  background-color: var(--fundo-principal);
+  border-radius: 8px;
+  border-left: 6px solid var(--destaque-inverso);
+  padding-left: 10px;
+  transition: border-left .3s, background-color 1s;
+
+ }
+
+ .curso:hover{
+  border-left: 13px solid var(--destaque);
+  transition: border-left .4s;
+  cursor: pointer;
+ }
+
+ p.periodo{
+  font-weight: bold;
+ }
+
  @media screen and (min-width:768px) {
   div#skill-container{
     grid-template-columns: 1fr 1fr;
   }
 
  }
+
