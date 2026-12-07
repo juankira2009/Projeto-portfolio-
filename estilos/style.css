@@ -201,7 +201,7 @@ div.barra{
   border-radius: 8px;
   border-left: 6px solid var(--destaque-inverso);
   padding-left: 10px;
-  transition: border-left .3s, background-color 1s;
+  transition: border-left .4s;
 
  }
 
@@ -220,8 +220,74 @@ div.barra{
   padding-top: 8px;
  }
 
+ div#projeto-container{
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 20px;
+ }
+
+ div#projeto-container .projeto{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  background-color: var(--fundo-principal);
+  border-radius: 10px;
+  border-left: 7px solid var(--destaque-inverso) ;
+  transition: border-left .5s;
+ }
+div#projeto-container .projeto:hover{
+  border-left: 14px solid var(--destaque);
+  transition: border-left .5s;
+  cursor: pointer;
+}
+
+ .foto2{
+  box-shadow: 4px 3px 4px rgba(0, 0, 0, 0.365);
+ }
+
+ footer{
+  text-align: center;
+  background-color: var(--destaque);
+  color: var(--texto-inverso);
+  padding: 10px;
+ }
+
+ a#pé{
+  color: var(--destaque-inverso);
+  text-decoration: none;
+ }
+
+ a#pé:hover{
+  color: aqua;
+ }
+
+
+      /* área do media screen  */
+
  @media screen and (min-width:768px) {
   div#skill-container{
     grid-template-columns: 1fr 1fr;
-  }}
+}
 
+div#projeto-container .projeto{
+  flex-direction: row-reverse;
+  justify-content: space-between;
+}
+
+#projeto-conatiner .projeto-info{
+  max-width: 60%;
+}
+
+
+img.foto2{
+  aspect-ratio: 3/2;
+  max-width: 40%;
+  max-height: 200px;
+}
+
+section#ficha img.foto{
+ margin-left: 40px;
+}
+
+}
