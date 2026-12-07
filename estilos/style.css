@@ -19,8 +19,8 @@
   --fundo-principal:#dfd6c5;
   --texto:#222222;
   --texto-inverso:#f2f2f2;
-  --destaque:#0c3d7d;
-  --destaque-inverso:#638cb6;
+  --destaque:#13417e;
+  --destaque-inverso:#3182d3;
   --fundo-card:#f2f2f2;
 }
 
@@ -154,9 +154,6 @@ position: relative;
 .obs p{
 font-size: .6em;
 }
-article#skills{
-  
-}
 
 #skill-container{
   display: grid;
@@ -216,12 +213,15 @@ div.barra{
 
  p.periodo{
   font-weight: bold;
+  padding: 5px;
+ }
+
+ p.titulacao{
+  padding-top: 8px;
  }
 
  @media screen and (min-width:768px) {
   div#skill-container{
     grid-template-columns: 1fr 1fr;
-  }
-
- }
+  }}
 
