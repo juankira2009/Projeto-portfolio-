@@ -33,7 +33,6 @@ body{
 }
 
 header{
-  
   background-color: var(--destaque);
   color: var(--texto);
   display: flex;
@@ -41,7 +40,9 @@ header{
   align-content: center;
   padding: 12px;
   box-shadow: 1px 10px 10px rgba(255, 255, 255, 0.612);
-  
+  position: sticky;
+  top: 0;
+  z-index: 1;
 }
 
 nav#menu ul{
@@ -74,7 +75,7 @@ main{
 
 section#ficha{
   background-color: var(--fundo-card);
-  padding: 20px;
+  padding: 15px;
   border-radius: 10px;
   grid-column: 2;
 }
@@ -89,7 +90,7 @@ section#ficha img.foto{
   outline: 7px solid var(--destaque);
   margin: auto;
   display: block;
-  margin-bottom: 15px ;
+  margin-bottom: 30px;
 }
 section#ficha h1{
   font-size: 1.8em;
@@ -103,7 +104,11 @@ div#social{
   justify-content: flex-end;
   gap: 20px;
   font-size: 1.2em;
-  margin-top: 20px;
+  margin-top: 15px;
+}
+
+p#pf{
+  font-size: 1.2em;
 }
 
 div#social a{
@@ -126,11 +131,11 @@ article{
 
 article h2{
   color: var(--destaque);
-  padding: 10px;
-  margin-bottom: 10px;
+  margin-bottom: 20px;
 }
 
 div#video-container {
+width: 100%;
 position: relative;
  aspect-ratio: 16/9;
  margin: auto;
@@ -141,10 +146,10 @@ position: relative;
   display: block;
   left: 0;
   top:0;
-  width: 95%;
-  height: 95%;
+  width: 100%;
+  height: 100%;
   border-radius: 7px;
-  margin: auto;
+  
 }
 .obs{
   margin-top: 5px;
@@ -163,6 +168,7 @@ font-size: .6em;
  #skill-container .info{
 display: flex;
 justify-content: space-between;
+align-items: center;
  }
 
  #skill-container .nome{
@@ -200,7 +206,7 @@ div.barra{
   background-color: var(--fundo-principal);
   border-radius: 8px;
   border-left: 6px solid var(--destaque-inverso);
-  padding-left: 10px;
+  padding-left: 15px;
   transition: border-left .4s;
 
  }
@@ -266,6 +272,27 @@ div#projeto-container .projeto:hover{
       /* área do media screen  */
 
  @media screen and (min-width:768px) {
+
+  main{
+    grid-template-columns: auto 300px auto auto ;
+    
+  }
+
+  section#ficha{
+    grid-column: 2 / 3;
+    height: fit-content;
+    position: sticky;
+    top: 72px;
+  }
+
+  p#pf{
+    font-size: 1em;
+  }
+
+  section#detalhes{
+    grid-column: 3 / 4;
+  }
+  
   div#skill-container{
     grid-template-columns: 1fr 1fr;
 }
@@ -285,9 +312,4 @@ img.foto2{
   max-width: 40%;
   max-height: 200px;
 }
-
-section#ficha img.foto{
- margin-left: 40px;
-}
-
 }
